@@ -13,8 +13,11 @@ This profile is where I document what I'm learning, what I'm building, and how I
 - Artificial Intelligence
 
 🌱 Building projects and improving my problem-solving skills.
+
 💬 Always happy to discuss technology and software.
+
 👯 Open to collaborating on interesting projects. 
+
 📫 How to reach me: https://www.linkedin.com/in/tanupriya-singh07/ on LinkedIn
 <!--
 **tanupriyasingh07/tanupriyasingh07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

@@ -1,4 +1,4 @@
-## Hi, I'm Tanupriya Singh.
+## Hi, I'm Tanupriya Singh
 
 Computer Science (Artificial Intelligence) undergraduate at Galgotias University.
 I'm interested in software engineering and artificial intelligence.

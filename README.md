@@ -55,7 +55,7 @@ An engineering project exploring reliability and recovery in software systems. F
 **PROJECT PROGRESS**
 
 - V1 — Completed
-- V2 — Completed
+- V2 — Currently Working
 - V3 — Planned
 
 <div align="center">

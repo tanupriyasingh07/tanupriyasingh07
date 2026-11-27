@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Tanupriya Singh
@@ -10,11 +9,11 @@
 <a href="https://codolio.com/profile/tanupriya_s">
 <img src="https://img.shields.io/badge/CODOLIO-8B5CF6?style=for-the-badge&logo=codeforces&logoColor=white" />
 </a>
-&nbsp;
+ 
 <a href="https://www.linkedin.com/in/tanupriya-singh07/">
 <img src="https://img.shields.io/badge/LINKEDIN-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-&nbsp;
+ 
 <a href="mailto:tanu99007@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-A78BFA?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
@@ -31,13 +30,13 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/01-SYSTEMS_ENGINEERING-8B5CF6?style=for-the-badge" />
 
-# ResilienceLab
+### ResilienceLab
 
 **Reliability · Recovery · Systems**
 
@@ -66,13 +65,13 @@ An engineering project exploring reliability and recovery in software systems. F
 
 </td>
 
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/02-AI_&_COMPUTER_VISION-6366F1?style=for-the-badge" />
 
-# HandSphere AI
+### HandSphere AI
 
 **Computer Vision · Interaction · 3D**
 
@@ -96,6 +95,41 @@ A browser-based interactive 3D particle experience that uses webcam-based hand t
 <div align="center">
 
 [↗ VIEW PROJECT](https://github.com/tanupriyasingh07/HandSphere-AI)
+
+</div>
+
+</td>
+
+<td width="34%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/03-DIGITAL_TWIN_&_MULTI_AGENT-7C3AED?style=for-the-badge" />
+
+### CivicVerse AI
+
+**Simulation · Multi-Agent · 3D Twin**
+
+</div>
+
+An urban heatwave crisis simulation and decision-intelligence platform built around the Aurelia Metro 8-zone 3D digital twin, combining multi-agent council arbitration, equity-aware optimization, and live replay.
+
+**TECH STACK**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,ts,sqlite&theme=dark" />
+
+`Python` `FastAPI` `React`  
+`TypeScript` `Three.js` `SQLite`
+
+**PROJECT HIGHLIGHTS**
+
+- 8-zone 3D city digital twin & strategy comparison
+- Multi-agent conflict arbitration & What-If lab
+- WebSocket timeline replay & walkthrough demo
+
+<div align="center">
+
+[↗ VIEW PROJECT](https://github.com/tanupriyasingh07/civicverse-ai)  ·  [▶ DEMO VIDEO](https://youtu.be/Y3DrIU2Rd0s)
 
 </div>
 
@@ -124,34 +158,3 @@ flowchart LR
     style D fill:#35205B,color:#fff,stroke:#9B72E8
     style E fill:#35205B,color:#fff,stroke:#9B72E8
     style F fill:#35205B,color:#fff,stroke:#9B72E8
-```
-
----
-
-## 03 / Technical Toolkit
-
-| Area | Technologies & Concepts |
-|:---|:---|
-| **Languages** | Java · Python · C · JavaScript · SQL |
-| **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks |
-| **Development** | Git · GitHub · VS Code · IntelliJ IDEA |
-| **AI & Data** | Machine Learning Fundamentals · NumPy · Pandas · OpenCV |
-| **Databases** | MySQL · PostgreSQL |
-
----
-
-## 04 / Currently Exploring
-
-- Software engineering and system design.
-- Practical AI/ML applications.
-- Stronger problem-solving through DSA.
-
----
-
-<div align="center">
-
-`THINK DEEPLY` · `BUILD CAREFULLY` · `KEEP EXPLORING`
-
-**Built with curiosity. Improved through iteration.**
-
-</div>

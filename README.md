@@ -158,3 +158,16 @@ flowchart LR
     style D fill:#35205B,color:#fff,stroke:#9B72E8
     style E fill:#35205B,color:#fff,stroke:#9B72E8
     style F fill:#35205B,color:#fff,stroke:#9B72E8
+```
+---
+
+## 03 / Technical Toolkit
+
+| Area | Technologies & Concepts |
+|:---|:---|
+| **Languages** | Java · Python · C · TypeScript · JavaScript · SQL |
+| **Frameworks & 3D** | FastAPI · React · Three.js |
+| **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks |
+| **Development** | Git · GitHub · VS Code · IntelliJ IDEA |
+| **AI & Data** | Machine Learning Fundamentals · Multi-Agent Systems · NumPy · Pandas · OpenCV |
+| **Databases** | MySQL · PostgreSQL · SQLite |
